@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Photo workflow folders contain local shoot assets, not source code.
+UNSORTED/
+RAW/
+JPEG/
+BACKUP_RAW/
+
+# JetBrains local project state.
+.idea/
